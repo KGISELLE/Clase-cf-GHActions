@@ -20,10 +20,12 @@ jobs:
       - name: Instalar dependencias
         run: npm install
 
+      - name: Analizar codigo
+        run: npm run lint
+
       - name: Ejecutar pruebas unitarias
         run: npm test
 
-      - name: Analizar codigo
-        run: npm run lint
+      
           
       
